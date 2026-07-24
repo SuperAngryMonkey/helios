@@ -120,8 +120,8 @@ xdg-open http://localhost:5000
 - [docs/OPERATIONS.md](docs/OPERATIONS.md) — systemd, logs, backups, common ops
 - [docs/decisions/](docs/decisions/) — ADRs
 - [HANDOFF.md](HANDOFF.md) — current deployment state, open items
-- [CHANGELOG.md](CHANGELOG.md) — version history
-- [SECURITY.md](SECURITY.md) — credentials handling, attack surface
+- [CHANGELOG.md](docs/CHANGELOG.md) — version history
+- [SECURITY.md](docs/SECURITY.md) — credentials handling, attack surface
 
 ## Hardware tested
 
