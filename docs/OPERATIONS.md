@@ -1,5 +1,8 @@
 # Operations
 
+> Addresses in this document are placeholders (RFC 5737 / example
+> tailnet), not real hosts. Substitute your own.
+
 ## Service control
 
 ```bash
@@ -78,7 +81,7 @@ Or a one-liner for a single register:
 /opt/helios/bin/python -c "
 from pymodbus.client import ModbusTcpClient
 from pymodbus import FramerType
-c = ModbusTcpClient(host='10.200.200.201', port=4660, framer=FramerType.RTU, timeout=3)
+c = ModbusTcpClient(host='198.51.100.201', port=4660, framer=FramerType.RTU, timeout=3)
 c.connect()
 r = c.read_holding_registers(address=0x0101, count=1, device_id=255)
 print(f'Battery: {r.registers[0]/10.0} V')
@@ -105,7 +108,7 @@ sudo -u postgres pg_restore -d helios helios-20260604.pgcustom
 
 The Modbus controller isn't replying. Check, in order:
 
-1. **TCP path**: `nc -zv 10.200.200.201 4660` from the helios LXC.
+1. **TCP path**: `nc -zv 198.51.100.201 4660` from the helios LXC.
 2. **Gateway config**: VirtualCOM mode must be **off**, inter-character
    time gap ≥ 50 ms, serial set to 9600 / 8 / N / 1.
 3. **Slave ID**: try `device_id=1` and `device_id=255` (Renogy broadcast).

@@ -44,6 +44,9 @@ cloud, no BT-1 dongle — just bytes on the wire and a browser tab.
   http://helios.tailnet-example.ts.net:5000
 ```
 
+> Hostnames and IP addresses throughout this repo are placeholders
+> (RFC 5737 ranges and an example tailnet). Substitute your own.
+
 ## Stack
 
 - Debian 12 LXC on Proxmox

@@ -2,8 +2,14 @@
 """Helios: full real-time Wanderer 30A telemetry."""
 from pymodbus.client import ModbusTcpClient
 from pymodbus import FramerType
+import os
 
-HOST, PORT, DEV = "10.200.200.201", 4660, 255
+# Reads the same variables as /etc/helios/controller.env.
+# The defaults below are documentation placeholders (RFC 5737) and will
+# not connect to anything — set CTRL_HOST for real use.
+HOST = os.environ.get("CTRL_HOST", "198.51.100.201")
+PORT = int(os.environ.get("CTRL_PORT", "4660"))
+DEV = int(os.environ.get("CTRL_DEVICE_ID", "255"))
 
 def main():
     c = ModbusTcpClient(host=HOST, port=PORT, framer=FramerType.RTU, timeout=3)

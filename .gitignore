@@ -25,3 +25,8 @@ config/*.env
 
 # Misc
 *.log
+
+# Agent/working notes — local only, contain real infrastructure detail
+HANDOFF.md
+CLAUDE.md
+.local-context/

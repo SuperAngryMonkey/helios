@@ -86,8 +86,8 @@ systemctl restart helios-web
 
 - ADR-0004 gains a "Revised 2026-06-19" section documenting the
   refactor and its rationale.
-- HANDOFF LAN IP bumped after DHCP renewal (10.0.1.149 → 10.0.1.155);
-  static reservation flagged as open item.
+- Handoff notes updated: the LXC's LAN address changed after a DHCP
+  renewal; a static reservation is flagged as an open item.
 
 ## [0.2.0] — 2026-06-05
 
